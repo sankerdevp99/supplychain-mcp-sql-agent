@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "supplychain-db": {
+      "command": "python",
+      "args": ["-m", "scagent.server"],
+      "env": {"SCAGENT_AUDIT_LOG": "results/audit.jsonl"}
+    }
+  }
+}
